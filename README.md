@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:  9-12-2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,115 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+~~~
+<html>
+<head>
+        <title>Slot Time Table</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+        <body>
+            
+            <h1 align="center">Slot Time Table - NIMALAN R</h1>
+            <table class="table table-hover table-bordered" >
+                <tr align="center" class="bg-info">
+                  <center> <th>Day/Time</th></center> 
+                    <th>Monday</th>
+                   <center> <th>Tuesday</th></center>
+                    <th>Wedneesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                    <th>Saturday</th>
+                   
+                </tr>
+                <tr align="center" class="bg-danger" >
+                  
+                    <th >8:00-9:30</th>
+                    <td>WEB DEVELOPMENT</td>
+                    <td>SOFTWARE</td>
+                    <td>SOFTWARE</td>
+                    <td>WEB DEVELOPMENT</td>
+                    <td>COMPUTER ARCHITECTURE</td>
+                    <td>PYTHON</td>
+                    
+                </tr>
+                <tr class="bg-primary">
+                    <th >9:30-9:45</th>
+                    <td align="center" colspan="6">BREAK TIME</td>
+                </tr>
+                <tr align="center" class="bg-success">
+                    <th >9:45-11:15</th>
+                    <td>EMPD</td>
+                    <td>MATRIX</td>
+                    <td>FREE SLOT</td>
+                    <td>PYTHON</td>
+                    <td>FREE SLOT</td>
+                    <td>DIGITAL ELECTRONICS</td>
+                </tr>
+                <tr class="bg-primary">
+                    <th >11:15-11:30</th>
+                    <td align="center" colspan="6">BREAK TIME</td>
+                </tr>
+                <tr align="center" class="bg-warning">
+                    <th>11:30-12:15</th>
+                    <td>LUNCH</td>
+                    <td>LUNCH</td>
+                    <td>LUNCH</td>
+                    <td>LUNCH</td>
+                    <td>LUNCH</td>
+                    <td>LUNCH</td>
+                    
+                   
+                    
+                </tr>
+                <tr align="center" class="bg-danger">
+                    <th >12:15-1:00</th>
+                    <td >MENTOR MEET</td>
+                    <td>MENTOR MEET</td>
+                    <td>MENTOR MEET</td>
+                    <td></td>
+                    <td>MENTOR MEET</td>
+                    <td></td>
+                </tr>
+                <tr class="bg-primary">
+                    <th >1:00-1:15</th>
+                    <td align="center" colspan="6">BREAK TIME</td>
+                </tr>
+                <tr align="center" class="bg-success">
+                    <th >1:15-2:45</th>
+                    <td>JAP</td>
+                    <td>EMPD</td>
+                    <td align="center" colspan="3">FREE SLOT</td>
+                    <td>COMPUTER ARCHITECTURE</td>
+                    
+                </tr>
+                <tr class="bg-primary">
+                    <th >2:45-3:00</th>
+                    <td align="center" colspan="6">BREAK TIME</td>
+                </tr>
+                <tr align="center" class="bg-success">
+                    <th >3:00-4:30</th>
+                    <td>WEB APPLICATION</td>
+                    <td colspan="1">WEB DEVELOPMENT</td>
+                    
+                    <td>PYTHON</td>
+                    <td>FREE SLOT</td>
+                    <td>EDM</td>
+                    <td>EDM</td>
+                    
+                    
+                </tr>
+            </table>
+            
+        </body>        
+</html>
+~~~
 
 
 ## OUTPUT:
+<img width="664" height="216" alt="image" src="https://github.com/user-attachments/assets/9e76df76-05fc-431f-b549-3bd8d399bf49" />
+
 
 
 ## RESULT:
